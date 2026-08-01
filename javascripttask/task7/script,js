@@ -1,0 +1,52 @@
+const text = document.getElementById("text");
+
+const bgBtn = document.getElementById("bgBtn");
+
+const fontBtn = document.getElementById("fontBtn");
+
+const centerBtn = document.getElementById("centerBtn");
+
+const resetBtn = document.getElementById("resetBtn");
+
+
+let fontSize = 16;
+
+
+
+bgBtn.addEventListener("click", function(){
+
+    text.style.backgroundColor = "lightblue";
+
+});
+
+
+
+fontBtn.addEventListener("click", function(){
+
+    fontSize = fontSize + 2;
+
+    text.style.fontSize = fontSize + "px";
+
+});
+
+
+
+centerBtn.addEventListener("click", function(){
+
+    text.style.textAlign = "center";
+
+});
+
+
+
+resetBtn.addEventListener("click", function(){
+
+    text.style.backgroundColor = "white";
+
+    text.style.fontSize = "16px";
+
+    text.style.textAlign = "left";
+
+    fontSize = 16;
+
+});

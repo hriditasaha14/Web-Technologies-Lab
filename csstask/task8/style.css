@@ -1,0 +1,39 @@
+/* Floating Contact Widget Styling */
+.contact-widget {
+    /* Step 2: Position fixed at bottom-right corner & Step 5: Remains visible when scrolling */
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    /* Step 3: Add padding, border, and background color */
+    padding: 15px;
+    border: 2px solid #333333;
+    background-color: #f0f4f8;
+
+    /* Step 4: Use z-index to keep it above other content */
+    z-index: 1000;
+
+    /* Transition for smooth hover effect */
+    transition: background-color 0.3s ease;
+}
+
+/* Step 6: Hover effect that changes background color */
+.contact-widget:hover {
+    background-color: #d1e3f8;
+}
+
+/* Text & Link Styling inside widget */
+.widget-title {
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.contact-widget p {
+    margin: 5px 0;
+}
+
+.contact-widget a {
+    color: #0056b3;
+    text-decoration: none;
+}

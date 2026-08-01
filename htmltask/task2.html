@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>University Admission Form</title>
+
+</head>
+
+
+<body>
+
+
+<h1>University Admission Form</h1>
+
+
+<form>
+
+
+    <fieldset>
+
+        <legend>Personal Info</legend>
+
+
+        <label>Full Name:</label>
+
+        <input type="text" name="name">
+
+        <br><br>
+
+
+        <label>Email:</label>
+
+        <input type="email" name="email">
+
+
+        <br><br>
+
+
+        <label>Date of Birth:</label>
+
+        <input type="date">
+    
+
+
+        <br><br>
+
+
+        <label>Gender:</label>
+
+
+        <input type="radio" name="gender" value="Male">Male
+
+
+        <input type="radio"name="gender" value="Female">Female
+
+
+        <br><br>
+
+
+
+        <label>Interests:</label>
+
+
+        <input 
+        type="checkbox" name="interest"value="Programming">Programming
+
+
+        <input 
+        type="checkbox"name="interest"value="Research">Research
+
+
+        <input 
+        type="checkbox" name="interest"value="Sports">Sports
+
+
+    </fieldset>
+
+
+
+    <br>
+
+
+
+    <fieldset>
+
+
+        <legend>Academic Info</legend>
+
+
+        <label>Previous Institution:</label>
+
+        <input 
+        type="text"
+        name="institution"
+        maxlength="100"
+        required>
+
+
+        <br><br>
+
+
+
+        <label>Course Selection:</label>
+
+
+        <select name="course" required>
+
+
+            <option value="">
+                Select Course
+            </option>
+
+
+            <option value="CSE">
+                Computer Science
+            </option>
+
+
+            <option value="EEE">
+                Electrical Engineering
+            </option>
+
+
+            <option value="BBA">
+                Business Administration
+            </option>
+
+
+        </select>
+
+
+        <br><br>
+
+
+
+        <label>Upload Transcript:</label>
+
+
+        <input 
+        type="file"
+        name="transcript"
+        required>
+
+
+        <br><br>
+
+
+
+        <label>Upload Resume:</label>
+
+
+        <input 
+        type="file"
+        name="resume">
+
+
+    </fieldset>
+
+
+
+    <br>
+
+
+
+    <input 
+    type="submit"
+    value="Submit">
+
+
+    <input 
+    type="reset"
+    value="Reset">
+
+
+
+</form>
+
+
+</body>
+
+
+</html>
